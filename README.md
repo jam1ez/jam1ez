@@ -1,7 +1,7 @@
 <a href="https://jam1ez.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-    <img alt="jamie — vex 96Z ctrl z, ranked first at vex worlds in 2025 and 2026. ASCII cherry blossom with pink petals." src="banner-light.png">
+    <img alt="jamie — vex 96Z ctrl z. ASCII cherry blossom with pink petals." src="banner-light.png">
   </picture>
 </a>
 
