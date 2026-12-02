@@ -7,7 +7,7 @@
 
 <br>
 
-i write robot code and build the tools around it: match video, docs, and small macOS utilities.
+i write robot code and build the tools around it: match video, docs, and macOS utilities.
 team captain, driver, design & build lead on [96Z ctrl z](https://www.instagram.com/96z.ctrlz/).
 
 <sub>[site](https://jam1ez.github.io) &nbsp;·&nbsp; [instagram](https://www.instagram.com/notjamiez/) &nbsp;·&nbsp; [email](mailto:jamiez0108@gmail.com)</sub>
