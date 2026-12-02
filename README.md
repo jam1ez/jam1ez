@@ -43,6 +43,6 @@ team captain, driver, design & build lead on [96Z ctrl z](https://www.instagram.
 
 <sub>**awards**</sub>
 
-**#1** at vex worlds, 2025 + 2026 &nbsp;·&nbsp; **13** tournament wins &nbsp;·&nbsp; **207–46–3** w–l–t &nbsp;·&nbsp; **41** awards
+**#1** at vex worlds, 2025 + 2026 &nbsp;·&nbsp; **division champions** at vex worlds 2026 &nbsp;·&nbsp; **13** tournament wins &nbsp;·&nbsp; **207–46–3** w–l–t &nbsp;·&nbsp; **41** awards
 
 <sub>2026 vex worlds: division champions, inspire award, ranked 1st (9–1) &nbsp;·&nbsp; 2025 vex worlds: ranked 1st (9–1)</sub>
